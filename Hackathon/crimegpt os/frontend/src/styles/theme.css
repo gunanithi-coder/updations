@@ -1,0 +1,40 @@
+:root {
+  /* Colors */
+  --bg-primary: #ffffff;      /* White */
+  --bg-secondary: #f1f5f9;    /* Light gray card background */
+  --bg-tertiary: #e2e8f0;     /* Gray input / button background */
+  
+  --accent-blue: #2563eb;     /* Primary brand blue */
+  --accent-blue-hover: #3b82f6;
+  --accent-blue-glow: rgba(37, 99, 235, 0.25);
+  
+  --accent-cyan: #06b6d4;     /* Secondary highlight */
+  --accent-cyan-hover: #22d3ee;
+  
+  --text-primary: #0f172a;    /* High contrast text */
+  --text-secondary: #475569;  /* Medium contrast text */
+  --text-muted: #94a3b8;     /* Low contrast / placeholder text */
+  
+  --border-color: rgba(0, 0, 0, 0.07);
+  --border-color-focus: rgba(59, 130, 246, 0.5);
+  
+  /* Status Colors */
+  --status-success: #10b981;
+  --status-warning: #f59e0b;
+  --status-error: #ef4444;
+  --status-info: #0ea5e9;
+  
+  /* Glassmorphism Details */
+  --glass-bg: rgba(255, 255, 255, 0.65);
+  --glass-border: rgba(0, 0, 0, 0.08);
+  --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.05);
+  --glass-backdrop-filter: blur(12px);
+  
+  /* Font Family */
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  
+  /* Layout Constants */
+  --sidebar-width: 260px;
+  --sidebar-collapsed-width: 70px;
+  --navbar-height: 64px;
+}

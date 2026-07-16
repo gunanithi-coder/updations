@@ -1,0 +1,23 @@
+export const ROUTES = {
+  LOGIN: "/login",
+  DASHBOARD: "/",
+  USERS: "/users",
+  ROLES: "/roles",
+  PERMISSIONS: "/permissions",
+  PROFILE: "/profile",
+  SETTINGS: "/settings",
+  NOTIFICATIONS: "/notifications",
+  AUDIT: "/audit",
+  // Placeholder routes
+  AI_ASSISTANT: "/ai-assistant",
+  ANALYTICS: "/analytics",
+  INVESTIGATION: "/investigation",
+  CASES: "/cases",
+  DOCUMENTS: "/documents",
+  EVIDENCE: "/evidence",
+  OCR: "/ocr",
+  LEGAL: "/legal",
+  SEARCH: "/search",
+  FORGOT_PASSWORD: "/forgot-password",
+  RESET_PASSWORD: "/reset-password",
+};
